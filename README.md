@@ -7,7 +7,7 @@ I configured **Rapid PVST** and used different verification commands to observe 
 
 ## Network Topology
 - 4 Cisco switches connected together.
-- 1 PC connected to Switch 3.
+- 2 PC connected to Switch 3.
 - Multiple connections between switches to create redundant paths.
 
 ## Configuration
