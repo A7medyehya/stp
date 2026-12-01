@@ -1,4 +1,4 @@
-# STP & Rapid PVST+ Lab
+# STP & Rapid PVST+
 
 ## Project Overview
 In this lab, I built a small network topology using **4 Cisco switches and 2 PC** to understand how Spanning Tree Protocol (STP) works and how it prevents Layer 2 switching loops.
